@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+auth_info/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+# Local scores may contain WhatsApp group and participant identifiers.
+data/points.json
+logs/
+*.log
+.DS_Store
+auth/
